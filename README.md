@@ -1,8 +1,19 @@
-# Cpp Journey 🚀
+<div align="center">
 
-A personal C++ learning repository documenting my journey from Programming Fundamentals to Object Oriented Programming. Written and practiced during my BS Electronics & Computing at COMSATS University Islamabad.
+# C++ Journey
 
----
+COMSATS coursework and practice programs from introductory C++ through object-oriented programming.
+
+<sub>C++ · Programming fundamentals · OOP</sub>
+
+</div>
+
+## At a glance
+
+| Area | Details |
+| --- | --- |
+| Programming fundamentals | Start with [Fundamentals](Fundamentals/) for arrays, loops, functions, and file handling. |
+| Practice | Compile one exercise at a time. Many examples are standalone programs. |
 
 ## 📂 Repository Structure
 
